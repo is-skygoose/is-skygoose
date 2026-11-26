@@ -1,5 +1,5 @@
-# Hello, my name is Kirill aka SkyGoose
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=is-skygoose&theme=merko"/>  
-<img src="https://github-readme-stats-flame-phi-50.vercel.app/api?username=is-skygoose&theme=merko"/> 
-<img src="https://github-readme-stats-flame-phi-50.vercel.app/api/top-langs/?username=is-skygoose&theme=merko"/>
+![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=is-skygoose&theme=darcula&animation=load&name=_SkyGoose_)
+![](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=is-skygoose&theme=darcula&animation=load&exclude=html%2Ccss%2Cjs%2Cts%2Cjava)
+![](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=is-skygoose&theme=darcula&animation=load&exclude=html%2Ccss%2Cjs%2Cts%2Cjava)
+![](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=is-skygoose&theme=darcula&animation=load)
+![](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=is-skygoose&theme=darcula&animation=load&timeZone=Europe%2FMoscow)
